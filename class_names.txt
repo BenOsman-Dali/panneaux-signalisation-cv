@@ -1,0 +1,12 @@
+cedez_passage
+danger_general
+limite_100
+limite_30
+limite_50
+limite_70
+passage_enfants
+rond_point
+route_prioritaire
+sens_interdit
+stop
+travaux
